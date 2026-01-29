@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+html(lang="zh-tw")
+	head
+		meta(charset="UTF-8")
+		meta(name="viewport", content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0")
+		meta(name='description', content='貴翰❤沛晴 5/1婚禮邀請您')
+		meta(property='og:title', content='Hank&Demi Wedding')
+		meta(property='og:description', content='貴翰❤沛晴 5/1婚禮邀請您')
+		meta(property='og:type', content='website')
+		meta(property='og:site_name', content='Hank&Demi Wedding')
+		meta(property='og:url', content='http://hankdemi.love/')
+		meta(property='og:image', content='http://hankdemi.love/assets/images/ogimage.jpg')
+		meta(property='og:locale', content='zh_TW')
+
+		title Hank&Demi Wedding
+		link(rel="stylesheet", href="assets/styles/main.css")
+		link(rel="shortcut icon", href="assets/images/favicon.png")
+	body
+		div(id="fb-root")
+		script.
+			(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+			(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+			m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+			})(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+			ga('create', 'UA-96208983-1', 'auto');
+			ga('send', 'pageview');
+
+
+		script.
+			(function(d, s, id) {
+			  var js, fjs = d.getElementsByTagName(s)[0];
+			  if (d.getElementById(id)) return;
+			  js = d.createElement(s); js.id = id;
+			  js.src = "//connect.facebook.net/zh_TW/sdk.js#xfbml=1&version=v2.8&appId=186884331810251";
+			  fjs.parentNode.insertBefore(js, fjs);
+			}(document, 'script', 'facebook-jssdk'));
+		
+		h1(class="seoHidden") Hank&Demi Wedding
+		div(id="loading")
+			div				
+				div(class="bar")
+					div(class="percent")
+				p Loading
+
+
+		section(id="masthead")
+			div(class="container")
+				div(class="door-left")
+				div(class="door-right")
+				div(class="bg")
+				div(class="content active")
+					img(class="logo", src="assets/images/logo.svg")
+					a(class="btn")
+						span 我要
+						span 參加
+
+		section(id="infomation")
+			h1 
+				img(src="assets/images/titleBorder.svg")
+				p 關於婚宴
+				img(src="assets/images/titleBorder.svg")
+			canvas(class="flower-top")
+			div(class="wrapper")
+				//- div(id="map")
+				div
+					div(class="map", id="map")
+						//- p 123
+					div(class="qa")
+						p(class="title") 什麼時候？
+						p 2017/05/01 星期一 中午 12:00
+						p(class="title") 在哪裡？			
+						p 新北市新莊區中央路 469 號 3F 伊麗莎白（典華）
+						p(class="title") 如何停車？
+						p 新莊典華B2停車場
+						p(class="title") 如何搭車？
+						p 搭乘桃園機場捷運 至 新莊副都心站 步行 5 分鐘
+			canvas(class="flower-bottom")
+		section(id="comment")
+			div(class="bg")
+				div(class="bgLayer-5")
+				div(class="bgLayer-4")
+				div(class="bgLayer-3")
+				div(class="bgLayer-2")
+				div(class="bgLayer-1")
+
+			h1 
+				img(src="assets/images/titleBorder.svg")
+				p 留言簽到
+				img(src="assets/images/titleBorder.svg")
+			div(class="fb-comments-container")
+				//- canvas(id="petal")
+				div(class="fb-comments", data-href="http://hankdemi.love", data-numposts="5", data-order-by="reverse_time")
+		section(id="invite")
+			//- div(class="bg")
+			canvas(class="bg")
+			form
+				//- h1 
+				//- 	img(src="assets/images/titleBorder.svg")
+				//- 	p 歡迎你
+				//- 	img(src="assets/images/titleBorder.svg")
+				p(class="back") 返回
+				h1(class="title") 歡迎，敬請填寫您的資料！
+
+				div(class="input-container")
+					input(type="text", id="invite-name", maxlength="100")
+					label(for="invite-name") 姓名
+				div(class="input-container")
+					input(type="tel", id="invite-tel", maxlength="10")
+					label(for="invite-tel") 聯絡號碼
+				div(class="input-container entered")
+					select(id="invite-friend")
+						option(value="0") 請選擇
+						option(value="1") 是
+						option(value="2") 否
+					label(for="invite-friend") 是否攜伴
+				div(class="input-container entered")
+					select(id="invite-kidSeat")
+						option(value="0") 請選擇
+						option(value="2") 需要
+						option(value="1") 不需要	
+					label(for="invite-kidSeat") 兒童座椅需求
+				div(class="input-container entered")
+					select(id="invite-foodType")
+						option(value="0") 請選擇
+						option(value="1") 葷食
+						option(value="2") 素食
+					label(for="invite-foodType") 飲食習慣
+				div(class="input-container entered")
+					select(id="invite-inviteType")
+						option(value="0") 請選擇
+						option(value="1") 電子喜帖
+						option(value="2") 紙本喜帖
+						option(value="3") 不用喜帖
+					label(for="invite-inviteType") 喜帖形式
+				div(class="input-container")
+					input(type="email", id="invite-email", maxlength="150")
+					label(for="invite-email") 信箱
+				div(class="input-container")
+					input(type="text", id="invite-address", maxlength="200")
+					label(for="invite-address") 地址
+				a(class="btn")
+
+
+		//- canvas(id="pixi-canvas")
+		//- section(id="page1", class="active")
+		//- 	h1 Page1
+		//- section(id="page2")
+		//- 	h1 Page2
+				
+		
+		//- script(src="assets/scripts/jquery-3.0.0.min.js")
+		//- script(src="assets/scripts/ScrollMagic.min.js")
+		//- script(src="assets/scripts/pixi.min.js")
+		//- script(src="assets/scripts/TweenMax.min.js")
+		//- script(src="assets/scripts/three.min.js")
+		//- script(src="assets/scripts/imagesloaded.pkgd.min.js")
+		script(src="assets/scripts/lib.js")
+		script(src="assets/scripts/main.js")
+		script(src="https://maps.googleapis.com/maps/api/js?key=AIzaSyD6HRIhL8Eus0Bclo-dS5bjhnakhnbIdOs&callback=initMap", async, defer)
+
+
+	
